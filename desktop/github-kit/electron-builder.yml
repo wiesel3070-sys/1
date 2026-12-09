@@ -1,0 +1,16 @@
+appId: com.selpo.gtaselpo
+productName: GTA-SELP
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+win:
+  target:
+    - target: portable
+      arch:
+        - x64
+  artifactName: GTA-SELP.exe
+portable:
+  artifactName: GTA-SELP.exe

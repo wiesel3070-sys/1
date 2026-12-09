@@ -1,0 +1,20 @@
+{
+  "version": "0.3.1",
+  "platform": "Windows 10 / 11 (64-bit)",
+  "builtAt": "2026-12-09T12:26:41.239Z",
+  "exe": {
+    "filename": "GTA-SELP.exe",
+    "sizeBytes": 13243904,
+    "sha256": "725cef25b2b473b2d414591eddec8e95d6ad3a7f9a959532603b4d364bf75104"
+  },
+  "zip": {
+    "filename": "GTA-SELP-win64.zip",
+    "sizeBytes": 7508800,
+    "sha256": "32b318bab9ecf5326780fd5402c0e0463c32c2be9093a277dd3cc2682914ff4d"
+  },
+  "kit": {
+    "filename": "GTA-SELP-github-kit.zip",
+    "sizeBytes": 2537,
+    "sha256": "9ca996e994ace73cf18913d10058660587969f7b9f862add903f266588594856"
+  }
+}

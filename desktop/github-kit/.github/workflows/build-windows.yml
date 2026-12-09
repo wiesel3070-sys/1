@@ -1,0 +1,27 @@
+name: Build Windows EXE (GTA-SELP)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm ci
+      - name: Build Vite web bundle
+        run: npm run build
+      - name: Install Electron & electron-builder
+        run: npm install --no-save electron electron-builder
+      - name: Package portable GTA-SELP.exe
+        run: npx electron-builder --config electron-builder.yml --win portable
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GTA-SELP-windows
+          path: release/GTA-SELP.exe
